@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire Account Portal",
+  "description": "Modern login portal for Free Fire with email and password sign-in, Google sign-in, password reset, and account registration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
